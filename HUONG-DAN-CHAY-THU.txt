@@ -1,0 +1,21 @@
+RẮN SĂN XU – CÁCH CHẠY THỬ
+
+Chơi thử sẵn (bản có nút test): https://hiepkod2005.github.io/ran-san-xu-cholon/ (hoặc https://profound-squirrel-680d22.netlify.app)
+   Bản đưa vào App (không nút test): app/index.html
+
+1. Chạy thử nhanh trên máy tính
+   Mở file app/index.html bằng Chrome. Bấm F12 > biểu tượng điện thoại để xem khung dọc.
+   Muốn có nút test (Đầy lượt, +5.000 Trứng, Qua boss, Ngày mới, Xóa dữ liệu) thì mở index.html ở gốc repo.
+
+2. Đưa lên Netlify (link HTTPS để thử trên điện thoại)
+   - Vào https://app.netlify.com/drop
+   - Kéo file index.html (hoặc cả thư mục có index.html và icon/) vào trang.
+   - Netlify trả về link dạng https://ten-ngau-nhien.netlify.app. Nếu link đang ở chế độ Private thì bấm Share > Public > Make public.
+
+3. Đưa vào App Chợ Lớn
+   - Đưa index.html và thư mục icon/ lên server của App (HTTPS).
+   - Thẻ game trên App dùng ảnh banner/banner-the-game-750x500.png, bấm thì mở link index.html toàn màn hình trong webview.
+   - Gắn window.ChoLonApp (close, share, openUrl) nếu có. Xem GHI-CHU-DEV.md, mục "Việc cần nối với App".
+
+4. Sửa mã nguồn rồi xuất lại file chạy
+   Xem src/README.txt.
